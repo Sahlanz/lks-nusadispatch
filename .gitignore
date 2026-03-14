@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+override.tf
+override.tf.json
+
+# Lambda zip artifacts
+lambda/*.zip
+terraform/lambda/*.zip
+
+# Node
+node_modules/
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
