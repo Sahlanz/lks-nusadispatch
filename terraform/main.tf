@@ -4,7 +4,7 @@ terraform {
     aws = { source = "hashicorp/aws", version = "~> 5.0" }
   }
   backend "s3" {
-    bucket = "lks-nusadispatch-tfstate-10"
+    bucket = "lks-nusadispatch-tfstate-nganjuk"
     key    = "nusadispatch/terraform.tfstate"
     region = "us-east-1"
   }
